@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 265" width="960" height="265" role="img" aria-labelledby="title">
+  <title id="title">Made Farrel Sind Cahyadi — Pengembangan web</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="0.85" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101626"/>
+      <stop offset="1" stop-color="#162C46"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#AAB4FF"/>
+      <stop offset="1" stop-color="#69EBD6"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#A1B9FF" opacity=".23"/>
+    </pattern>
+    <clipPath id="card">
+      <rect width="960" height="265" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="960" height="265" fill="url(#background)"/>
+    <path d="M652 0h308v265H570z" fill="url(#dots)"/>
+    <g fill="none" stroke="#78DDDD">
+      <circle cx="818" cy="129" r="106" opacity=".18"/>
+      <circle cx="818" cy="129" r="78" opacity=".38"/>
+    </g>
+    <circle cx="818" cy="129" r="56" fill="#192F4A" stroke="#627DAD"/>
+    <path d="m800 115-15 14 15 14m36-28 15 14-15 14m-12-32-12 36" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="818" cy="23" r="4" fill="#AAB4FF"/>
+    <circle cx="896" cy="129" r="5" fill="#69EBD6"/>
+
+    <path d="M55 62h45" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <text x="54" y="147" fill="#F6F8FF" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700">Made Farrel Sind Cahyadi</text>
+    <text x="56" y="193" fill="#AEEFE9" font-family="Arial, Helvetica, sans-serif" font-size="26">Pengembangan web dengan Laravel</text>
+  </g>
+</svg>
