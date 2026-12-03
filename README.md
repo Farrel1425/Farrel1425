@@ -7,5 +7,5 @@
 <p align="center">
   <a href="https://github.com/Farrel1425?tab=repositories">Repositori</a>
   &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/farrel.sind/">Instagram</a>
+  <a href="https://www.instagram.com/made_farrel/">Instagram</a>
 </p>

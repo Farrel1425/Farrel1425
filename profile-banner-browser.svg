@@ -41,7 +41,7 @@
   <text x="45" y="151" fill="#1E2030" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700">Made Farrel</text>
   <text x="45" y="214" fill="#1E2030" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700">Sind Cahyadi</text>
   <path d="M48 246H465" stroke="#BEB3A0"/>
-  <text x="48" y="277" fill="#2549DE" font-family="Consolas, monospace" font-size="18" font-weight="700">@Farrel1425</text>
+  <text x="48" y="277" fill="#2549DE" font-family="Consolas, monospace" font-size="18" font-weight="700">@made_farrel</text>
 
   <g stroke="#202131" stroke-width="2.5">
     <rect x="588" y="87" width="301" height="166" rx="15" fill="#15287A"/>
