@@ -1,11 +1,7 @@
-![Made Farrel Sind Cahyadi — Pengembangan web](./profile-banner.svg)
+![Made Farrel Sind Cahyadi — Web Developer](./profile-banner.svg)
 
 <p align="center">
   Saya mengembangkan situs dan aplikasi web untuk bisnis dan komunitas.
-</p>
-
-<p align="center">
-  <code>PHP</code> &nbsp; <code>Laravel</code> &nbsp; <code>Blade</code>
 </p>
 
 <p align="center">

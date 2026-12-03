@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 265" width="960" height="265" role="img" aria-labelledby="title">
-  <title id="title">Made Farrel Sind Cahyadi — Pengembangan web</title>
+  <title id="title">Made Farrel Sind Cahyadi — Web Developer</title>
   <defs>
     <linearGradient id="background" x2="1" y2="0.85" gradientUnits="objectBoundingBox">
       <stop stop-color="#101626"/>
@@ -31,6 +31,6 @@
 
     <path d="M55 62h45" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
     <text x="54" y="147" fill="#F6F8FF" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700">Made Farrel Sind Cahyadi</text>
-    <text x="56" y="193" fill="#AEEFE9" font-family="Arial, Helvetica, sans-serif" font-size="26">Pengembangan web dengan Laravel</text>
+    <text x="56" y="193" fill="#AEEFE9" font-family="Arial, Helvetica, sans-serif" font-size="26">Web Developer</text>
   </g>
 </svg>
