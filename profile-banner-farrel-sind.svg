@@ -5,7 +5,7 @@
       <rect x="523" y="1" width="436" height="318" rx="21"/>
     </clipPath>
     <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
-      <path d="M25 0H0V25" fill="none" stroke="#AFF2CC" stroke-opacity=".24"/>
+      <path d="M25 0H0V25" fill="none" stroke="#B8CBFF" stroke-opacity=".24"/>
     </pattern>
   </defs>
   <style>
@@ -29,11 +29,11 @@
 
   <rect x="1" y="1" width="958" height="318" rx="21" fill="#FFF8E9" stroke="#D7CCBA" stroke-width="2"/>
   <g clip-path="url(#panel)">
-    <path d="M523 0H960V320H523Z" fill="#145341"/>
+    <path d="M523 0H960V320H523Z" fill="#2549DE"/>
     <path d="M523 0H960V320H523Z" fill="url(#grid)"/>
-    <circle cx="881" cy="31" r="114" fill="none" stroke="#91D9B1" stroke-opacity=".52"/>
-    <circle cx="881" cy="31" r="91" fill="none" stroke="#91D9B1" stroke-opacity=".52"/>
-    <path d="M548 277h33m-16.5-16.5v33m338-47h24m-12-12v24" stroke="#CBF3DA" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="881" cy="31" r="114" fill="none" stroke="#A8BEFF" stroke-opacity=".52"/>
+    <circle cx="881" cy="31" r="91" fill="none" stroke="#A8BEFF" stroke-opacity=".52"/>
+    <path d="M548 277h33m-16.5-16.5v33m338-47h24m-12-12v24" stroke="#D2DDFF" stroke-width="2" stroke-linecap="round"/>
   </g>
 
   <rect x="48" y="44" width="151" height="34" rx="17" fill="#F7FE79" stroke="#202131" stroke-width="1.5"/>
@@ -41,25 +41,25 @@
   <text x="45" y="151" fill="#1E2030" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700">Made Farrel</text>
   <text x="45" y="214" fill="#1E2030" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700">Sind Cahyadi</text>
   <path d="M48 246H465" stroke="#BEB3A0"/>
-  <text x="48" y="277" fill="#145341" font-family="Consolas, monospace" font-size="18" font-weight="700">@farrel.sind</text>
+  <text x="48" y="277" fill="#2549DE" font-family="Consolas, monospace" font-size="18" font-weight="700">@farrel.sind</text>
 
   <g stroke="#202131" stroke-width="2.5">
-    <rect x="588" y="87" width="301" height="166" rx="15" fill="#0C342A"/>
-    <rect x="578" y="76" width="301" height="166" rx="15" fill="#E8F9EE"/>
+    <rect x="588" y="87" width="301" height="166" rx="15" fill="#15287A"/>
+    <rect x="578" y="76" width="301" height="166" rx="15" fill="#FFF8E9"/>
     <path d="M579 110h299"/>
     <circle cx="600" cy="94" r="4" fill="#FF9F84" stroke-width="1.5"/>
     <circle cx="615" cy="94" r="4" fill="#F7FE79" stroke-width="1.5"/>
-    <circle cx="630" cy="94" r="4" fill="#A8DAB7" stroke-width="1.5"/>
+    <circle cx="630" cy="94" r="4" fill="#A4BFFF" stroke-width="1.5"/>
     <rect class="swatch" x="600" y="129" width="98" height="88" rx="9" fill="#F7FE79"/>
   </g>
   <path d="m636 161-12 12 12 12m26-24 12 12-12 12m-8-30-10 36" fill="none" stroke="#202131" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="719" y="136" width="130" height="10" rx="5" fill="#267955"/>
-  <rect x="719" y="157" width="102" height="7" rx="3.5" fill="#98C7AC"/>
-  <rect x="719" y="173" width="119" height="7" rx="3.5" fill="#98C7AC"/>
-  <rect x="719" y="195" width="63" height="16" rx="8" fill="#BEEDCD"/>
+  <rect x="719" y="136" width="130" height="10" rx="5" fill="#2549DE"/>
+  <rect x="719" y="157" width="102" height="7" rx="3.5" fill="#C5C9D8"/>
+  <rect x="719" y="173" width="119" height="7" rx="3.5" fill="#C5C9D8"/>
+  <rect x="719" y="195" width="63" height="16" rx="8" fill="#DCE4FF"/>
 
   <g class="cursor" stroke="#202131" stroke-width="2.5" stroke-linejoin="round">
-    <path d="m770 225 11 38 7-16 16-6z" fill="#0C342A" opacity=".5"/>
+    <path d="m770 225 11 38 7-16 16-6z" fill="#15287A" opacity=".5"/>
     <path d="m766 221 11 38 7-16 16-6z" fill="#FFAA75"/>
   </g>
 </svg>
